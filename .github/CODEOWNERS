@@ -1,0 +1,17 @@
+# Code Owners for this repository
+# Lines starting with # are comments
+
+# Default owner for everything
+* @youlin-valley
+
+# Documentation files
+*.md @youlin-valley
+/docs/ @youlin-valley
+
+# Source code
+/src/ @youlin-valley
+
+# Configuration files
+*.json @youlin-valley
+*.yml @youlin-valley
+*.yaml @youlin-valley
