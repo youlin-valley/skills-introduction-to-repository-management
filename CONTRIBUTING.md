@@ -30,7 +30,6 @@ Thank you for your interest in contributing! We welcome contributions from every
 2. Update documentation if needed
 3. Make sure all tests pass
 4. Request review from maintainers
-5. 
 
 ## Questions?
 
