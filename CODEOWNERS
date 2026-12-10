@@ -1,0 +1,21 @@
+# Core functionality - changes here should be rare!
+/src/app.py @youlin-valley
+/src/backend/database.py @youlin-valley
+/src/backend/config.py @youlin-valley
+/src/static/ @youlin-valley
+
+# Tests - important for quality
+/tests/ @youlin-valley
+
+# Documentation - anyone can help!
+*.md @youlin-valley
+/docs/ @youlin-valley
+
+# Configuration files
+*.toml @youlin-valley
+*.json @youlin-valley
+*.yml @youlin-valley
+*.yaml @youlin-valley
+
+# GitHub workflows
+/.github/ @youlin-valley
